@@ -1,50 +1,45 @@
 {
-  "updatedAt": "2026-11-28T21:44:54.460Z",
+  "updatedAt": "2026-11-29T21:44:29.644Z",
   "stocks": [
     {
       "keyword": "ファナック",
-      "currentMood": -50,
-      "moodChange": -44,
+      "currentMood": 60,
+      "moodChange": 110,
       "priceChangePct": 4.81,
-      "signals": [
-        "警戒なのに株価上昇",
-        "Mood急落",
-        "悲観急変"
-      ],
-      "priority": "高",
+      "signals": [],
+      "priority": "通常",
       "status": "計算済み"
     },
     {
       "keyword": "ソフトバンクグループ",
-      "currentMood": -52,
-      "moodChange": -34,
+      "currentMood": -26,
+      "moodChange": 26,
       "priceChangePct": 3.13,
       "signals": [
-        "警戒なのに株価上昇",
-        "Mood急落",
-        "悲観急変"
-      ],
-      "priority": "高",
-      "status": "計算済み"
-    },
-    {
-      "keyword": "メタプラネット",
-      "currentMood": 34,
-      "moodChange": -26,
-      "priceChangePct": 3.98,
-      "signals": [
-        "Mood急落"
+        "警戒なのに株価上昇"
       ],
       "priority": "中",
       "status": "計算済み"
     },
     {
-      "keyword": "データセクション",
-      "currentMood": 10,
-      "moodChange": -10,
-      "priceChangePct": -1.07,
+      "keyword": "メタプラネット",
+      "currentMood": 34,
+      "moodChange": 0,
+      "priceChangePct": 3.98,
       "signals": [],
       "priority": "通常",
+      "status": "計算済み"
+    },
+    {
+      "keyword": "データセクション",
+      "currentMood": -50,
+      "moodChange": -60,
+      "priceChangePct": -1.07,
+      "signals": [
+        "Mood急落",
+        "悲観急変"
+      ],
+      "priority": "高",
       "status": "計算済み"
     }
   ]

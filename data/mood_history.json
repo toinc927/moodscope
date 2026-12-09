@@ -606,6 +606,17 @@
       "confidence": 1
     },
     {
+      "keyword": "アストロスケール",
+      "date": "2026-12-09",
+      "mood": -33,
+      "label": "警戒",
+      "negative": 67,
+      "positive": 33,
+      "posts24h": 524,
+      "heat": 46,
+      "confidence": 0.976
+    },
+    {
       "keyword": "キオクシア",
       "date": "2026-10-08",
       "mood": -20,
@@ -1253,6 +1264,17 @@
       "posts24h": 471,
       "heat": 89,
       "confidence": 1
+    },
+    {
+      "keyword": "キオクシア",
+      "date": "2026-12-09",
+      "mood": -40,
+      "label": "警戒",
+      "negative": 71,
+      "positive": 29,
+      "posts24h": 119,
+      "heat": 40,
+      "confidence": 0.941
     },
     {
       "keyword": "ソフトバンクグループ",
@@ -1926,6 +1948,17 @@
       "confidence": 0.906
     },
     {
+      "keyword": "ソフトバンクグループ",
+      "date": "2026-12-09",
+      "mood": -23,
+      "label": "警戒",
+      "negative": 62,
+      "positive": 38,
+      "posts24h": 496,
+      "heat": 43,
+      "confidence": 0.959
+    },
+    {
       "keyword": "データセクション",
       "date": "2026-10-06",
       "mood": -29,
@@ -2594,6 +2627,17 @@
       "positive": 23,
       "posts24h": 1081,
       "heat": 76,
+      "confidence": 1
+    },
+    {
+      "keyword": "データセクション",
+      "date": "2026-12-09",
+      "mood": 36,
+      "label": "楽観",
+      "negative": 32,
+      "positive": 68,
+      "posts24h": 861,
+      "heat": 68,
       "confidence": 1
     },
     {
@@ -3268,6 +3312,17 @@
       "confidence": 1
     },
     {
+      "keyword": "ファナック",
+      "date": "2026-12-09",
+      "mood": -44,
+      "label": "警戒",
+      "negative": 72,
+      "positive": 28,
+      "posts24h": 641,
+      "heat": 49,
+      "confidence": 0.995
+    },
+    {
       "keyword": "メタプラネット",
       "date": "2026-10-06",
       "mood": 13,
@@ -3939,6 +3994,17 @@
       "confidence": 1
     },
     {
+      "keyword": "メタプラネット",
+      "date": "2026-12-09",
+      "mood": -12,
+      "label": "中立",
+      "negative": 56,
+      "positive": 44,
+      "posts24h": 310,
+      "heat": 53,
+      "confidence": 1
+    },
+    {
       "keyword": "三菱重工業",
       "date": "2026-10-08",
       "mood": 0,
@@ -4487,6 +4553,17 @@
       "posts24h": 382,
       "heat": 32,
       "confidence": 0.899
+    },
+    {
+      "keyword": "三菱重工業",
+      "date": "2026-12-09",
+      "mood": -50,
+      "label": "警戒",
+      "negative": 75,
+      "positive": 25,
+      "posts24h": 797,
+      "heat": 58,
+      "confidence": 1
     },
     {
       "keyword": "三菱電機",
@@ -5138,6 +5215,17 @@
       "confidence": 0.994
     },
     {
+      "keyword": "三菱電機",
+      "date": "2026-12-09",
+      "mood": 8,
+      "label": "中立",
+      "negative": 46,
+      "positive": 54,
+      "posts24h": 120,
+      "heat": 42,
+      "confidence": 0.952
+    },
+    {
       "keyword": "任天堂",
       "date": "2026-10-08",
       "mood": 2,
@@ -5787,6 +5875,17 @@
       "confidence": 1
     },
     {
+      "keyword": "任天堂",
+      "date": "2026-12-09",
+      "mood": 8,
+      "label": "中立",
+      "negative": 46,
+      "positive": 54,
+      "posts24h": 406,
+      "heat": 88,
+      "confidence": 1
+    },
+    {
       "keyword": "信越化学工業",
       "date": "2026-10-08",
       "mood": 55,
@@ -6172,5 +6271,5 @@
       "confidence": 0.861
     }
   ],
-  "updatedAt": "2026-12-08T03:32:37.354Z"
+  "updatedAt": "2026-12-09T00:42:10.210Z"
 }

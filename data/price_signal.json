@@ -1,95 +1,95 @@
 {
-  "updatedAt": "2026-12-10T05:01:33.115Z",
+  "updatedAt": "2026-12-11T07:04:15.697Z",
   "stocks": [
     {
       "keyword": "アストロスケール",
       "symbol": "186A.T",
-      "date": "2026-12-10",
-      "close": 870,
-      "previousClose": 845,
-      "changePct": 2.96,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 856,
+      "previousClose": 861,
+      "changePct": -0.58,
+      "direction": "下落"
     },
     {
       "keyword": "キオクシア",
       "symbol": "285A.T",
-      "date": "2026-12-10",
-      "close": 9578,
-      "previousClose": 9377,
-      "changePct": 2.14,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 8750,
+      "previousClose": 9526,
+      "changePct": -8.15,
+      "direction": "下落"
     },
     {
       "keyword": "ソフトバンクグループ",
       "symbol": "9984.T",
-      "date": "2026-12-10",
-      "close": 3505,
-      "previousClose": 3300,
-      "changePct": 6.21,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 3318,
+      "previousClose": 3458,
+      "changePct": -4.05,
+      "direction": "下落"
     },
     {
       "keyword": "データセクション",
       "symbol": "3905.T",
-      "date": "2026-12-10",
-      "close": 814,
-      "previousClose": 842,
-      "changePct": -3.33,
+      "date": "2026-12-11",
+      "close": 784,
+      "previousClose": 812,
+      "changePct": -3.45,
       "direction": "下落"
     },
     {
       "keyword": "ファナック",
       "symbol": "6954.T",
-      "date": "2026-12-10",
-      "close": 5671,
-      "previousClose": 5622,
-      "changePct": 0.87,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 5426,
+      "previousClose": 5628,
+      "changePct": -3.59,
+      "direction": "下落"
     },
     {
       "keyword": "メタプラネット",
       "symbol": "3350.T",
-      "date": "2026-12-10",
-      "close": 143,
-      "previousClose": 134,
-      "changePct": 6.72,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 126,
+      "previousClose": 143,
+      "changePct": -11.89,
+      "direction": "下落"
     },
     {
       "keyword": "三菱重工業",
       "symbol": "7011.T",
-      "date": "2026-12-10",
-      "close": 3083,
-      "previousClose": 3031,
-      "changePct": 1.72,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 3017,
+      "previousClose": 3071,
+      "changePct": -1.76,
+      "direction": "下落"
     },
     {
       "keyword": "三菱電機",
       "symbol": "6503.T",
-      "date": "2026-12-10",
-      "close": 4897,
-      "previousClose": 4873,
-      "changePct": 0.49,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 4735,
+      "previousClose": 4859,
+      "changePct": -2.55,
+      "direction": "下落"
     },
     {
       "keyword": "任天堂",
       "symbol": "7974.T",
-      "date": "2026-12-10",
-      "close": 8969,
-      "previousClose": 8906,
-      "changePct": 0.71,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 8763,
+      "previousClose": 9042,
+      "changePct": -3.09,
+      "direction": "下落"
     },
     {
       "keyword": "信越化学工業",
       "symbol": "4063.T",
-      "date": "2026-12-10",
-      "close": 5751,
-      "previousClose": 5749,
-      "changePct": 0.03,
-      "direction": "上昇"
+      "date": "2026-12-11",
+      "close": 5466,
+      "previousClose": 5720,
+      "changePct": -4.44,
+      "direction": "下落"
     }
   ]
 }

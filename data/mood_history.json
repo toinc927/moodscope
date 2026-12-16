@@ -685,13 +685,13 @@
     {
       "keyword": "アストロスケール",
       "date": "2026-12-16",
-      "mood": -42,
+      "mood": -27,
       "label": "警戒",
-      "negative": 71,
-      "positive": 29,
-      "posts24h": 601,
-      "heat": 51,
-      "confidence": 1
+      "negative": 64,
+      "positive": 36,
+      "posts24h": 538,
+      "heat": 46,
+      "confidence": 0.978
     },
     {
       "keyword": "キオクシア",
@@ -1422,12 +1422,12 @@
     {
       "keyword": "キオクシア",
       "date": "2026-12-16",
-      "mood": -48,
+      "mood": -38,
       "label": "警戒",
-      "negative": 74,
-      "positive": 26,
-      "posts24h": 159,
-      "heat": 51,
+      "negative": 69,
+      "positive": 31,
+      "posts24h": 373,
+      "heat": 81,
       "confidence": 1
     },
     {
@@ -2181,13 +2181,13 @@
     {
       "keyword": "ソフトバンクグループ",
       "date": "2026-12-16",
-      "mood": -12,
+      "mood": -8,
       "label": "中立",
-      "negative": 56,
-      "positive": 44,
-      "posts24h": 504,
-      "heat": 44,
-      "confidence": 0.962
+      "negative": 54,
+      "positive": 46,
+      "posts24h": 698,
+      "heat": 55,
+      "confidence": 1
     },
     {
       "keyword": "データセクション",
@@ -2929,13 +2929,13 @@
     {
       "keyword": "データセクション",
       "date": "2026-12-16",
-      "mood": 19,
+      "mood": 12,
       "label": "中立",
-      "negative": 39,
-      "positive": 61,
-      "posts24h": 336,
-      "heat": 23,
-      "confidence": 0.859
+      "negative": 44,
+      "positive": 56,
+      "posts24h": 958,
+      "heat": 61,
+      "confidence": 1
     },
     {
       "keyword": "ファナック",
@@ -3688,13 +3688,13 @@
     {
       "keyword": "ファナック",
       "date": "2026-12-16",
-      "mood": 0,
+      "mood": -12,
       "label": "中立",
-      "negative": 50,
-      "positive": 50,
-      "posts24h": 674,
-      "heat": 51,
-      "confidence": 1
+      "negative": 59,
+      "positive": 41,
+      "posts24h": 66,
+      "heat": 0,
+      "confidence": 0.692
     },
     {
       "keyword": "メタプラネット",
@@ -4447,13 +4447,13 @@
     {
       "keyword": "メタプラネット",
       "date": "2026-12-16",
-      "mood": 6,
+      "mood": 16,
       "label": "中立",
-      "negative": 47,
-      "positive": 53,
-      "posts24h": 214,
-      "heat": 39,
-      "confidence": 0.939
+      "negative": 42,
+      "positive": 58,
+      "posts24h": 566,
+      "heat": 75,
+      "confidence": 1
     },
     {
       "keyword": "三菱重工業",
@@ -5063,13 +5063,13 @@
     {
       "keyword": "三菱重工業",
       "date": "2026-12-16",
-      "mood": -53,
-      "label": "警戒",
-      "negative": 81,
-      "positive": 19,
-      "posts24h": 300,
-      "heat": 22,
-      "confidence": 0.855
+      "mood": -84,
+      "label": "総悲観",
+      "negative": 92,
+      "positive": 8,
+      "posts24h": 836,
+      "heat": 59,
+      "confidence": 1
     },
     {
       "keyword": "三菱電機",
@@ -5800,13 +5800,13 @@
     {
       "keyword": "三菱電機",
       "date": "2026-12-16",
-      "mood": -32,
-      "label": "警戒",
-      "negative": 67,
-      "positive": 33,
-      "posts24h": 117,
-      "heat": 42,
-      "confidence": 0.953
+      "mood": -10,
+      "label": "中立",
+      "negative": 55,
+      "positive": 45,
+      "posts24h": 403,
+      "heat": 87,
+      "confidence": 1
     },
     {
       "keyword": "任天堂",
@@ -6537,13 +6537,13 @@
     {
       "keyword": "任天堂",
       "date": "2026-12-16",
-      "mood": 6,
+      "mood": 2,
       "label": "中立",
-      "negative": 47,
-      "positive": 53,
-      "posts24h": 120,
-      "heat": 44,
-      "confidence": 0.964
+      "negative": 49,
+      "positive": 51,
+      "posts24h": 128,
+      "heat": 47,
+      "confidence": 0.982
     },
     {
       "keyword": "信越化学工業",
@@ -6951,7 +6951,18 @@
       "posts24h": 754,
       "heat": 45,
       "confidence": 0.972
+    },
+    {
+      "keyword": "信越化学工業",
+      "date": "2026-12-16",
+      "mood": 99,
+      "label": "浮かれてる",
+      "negative": 0,
+      "positive": 100,
+      "posts24h": 730,
+      "heat": 48,
+      "confidence": 0.99
     }
   ],
-  "updatedAt": "2026-12-16T07:01:24.307Z"
+  "updatedAt": "2026-12-16T22:13:45.448Z"
 }

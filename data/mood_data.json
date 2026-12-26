@@ -1,84 +1,84 @@
 {
-  "updatedAt": "2026-12-25T19:41:48.395Z",
+  "updatedAt": "2026-12-26T18:46:30.764Z",
   "stocks": [
     {
       "keyword": "ファナック",
-      "date": "2026-12-26",
-      "posts24h": 116,
-      "baselinePosts24h": 652,
-      "heat": 0,
+      "date": "2026-12-27",
+      "posts24h": 792,
+      "baselinePosts24h": 645,
+      "heat": 57,
       "status": "計算済み"
     },
     {
       "keyword": "ソフトバンクグループ",
-      "date": "2026-12-26",
-      "posts24h": 469,
-      "baselinePosts24h": 534,
-      "heat": 45,
+      "date": "2026-12-27",
+      "posts24h": 1641,
+      "baselinePosts24h": 500,
+      "heat": 93,
       "status": "計算済み"
     },
     {
       "keyword": "メタプラネット",
-      "date": "2026-12-26",
-      "posts24h": 234,
+      "date": "2026-12-27",
+      "posts24h": 198,
       "baselinePosts24h": 309,
-      "heat": 40,
+      "heat": 34,
       "status": "計算済み"
     },
     {
       "keyword": "データセクション",
-      "date": "2026-12-26",
-      "posts24h": 922,
+      "date": "2026-12-27",
+      "posts24h": 1613,
       "baselinePosts24h": 975,
-      "heat": 48,
+      "heat": 68,
       "status": "計算済み"
     },
     {
       "keyword": "キオクシア",
-      "date": "2026-12-26",
-      "posts24h": 679,
-      "baselinePosts24h": 195,
-      "heat": 95,
+      "date": "2026-12-27",
+      "posts24h": 508,
+      "baselinePosts24h": 292,
+      "heat": 70,
       "status": "計算済み"
     },
     {
       "keyword": "任天堂",
-      "date": "2026-12-26",
-      "posts24h": 657,
+      "date": "2026-12-27",
+      "posts24h": 687,
       "baselinePosts24h": 148,
       "heat": 100,
       "status": "計算済み"
     },
     {
       "keyword": "信越化学工業",
-      "date": "2026-12-26",
-      "posts24h": 929,
+      "date": "2026-12-27",
+      "posts24h": 921,
       "baselinePosts24h": 753,
-      "heat": 58,
+      "heat": 57,
       "status": "計算済み"
     },
     {
       "keyword": "三菱重工業",
-      "date": "2026-12-26",
-      "posts24h": 1138,
-      "baselinePosts24h": 713,
-      "heat": 67,
+      "date": "2026-12-27",
+      "posts24h": 1100,
+      "baselinePosts24h": 733,
+      "heat": 65,
       "status": "計算済み"
     },
     {
       "keyword": "三菱電機",
-      "date": "2026-12-26",
-      "posts24h": 160,
+      "date": "2026-12-27",
+      "posts24h": 118,
       "baselinePosts24h": 145,
-      "heat": 54,
+      "heat": 43,
       "status": "計算済み"
     },
     {
       "keyword": "アストロスケール",
-      "date": "2026-12-26",
-      "posts24h": 889,
-      "baselinePosts24h": 613,
-      "heat": 63,
+      "date": "2026-12-27",
+      "posts24h": 924,
+      "baselinePosts24h": 632,
+      "heat": 64,
       "status": "計算済み"
     }
   ]

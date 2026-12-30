@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:12:09.320Z",
+  "updatedAt": "2026-12-30T23:53:25.826Z",
   "records": [
     {
       "date": "2026-10-07",
@@ -14605,8 +14605,8 @@
       "heat": 61,
       "negative": 0,
       "positive": 100,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 1014,
+      "nextReturnPct": 1.5
     },
     {
       "date": "2026-12-29",
@@ -14623,8 +14623,8 @@
       "heat": 65,
       "negative": 66,
       "positive": 34,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 9081,
+      "nextReturnPct": 6.09
     },
     {
       "date": "2026-12-29",
@@ -14641,8 +14641,8 @@
       "heat": 39,
       "negative": 57,
       "positive": 43,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 4387,
+      "nextReturnPct": 1.2
     },
     {
       "date": "2026-12-29",
@@ -14661,8 +14661,8 @@
       "heat": 3,
       "negative": 47,
       "positive": 53,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 806,
+      "nextReturnPct": -4.05
     },
     {
       "date": "2026-12-29",
@@ -14681,8 +14681,8 @@
       "heat": 0,
       "negative": 62,
       "positive": 38,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 6275,
+      "nextReturnPct": 2.45
     },
     {
       "date": "2026-12-29",
@@ -14699,8 +14699,8 @@
       "heat": 52,
       "negative": 33,
       "positive": 67,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 149,
+      "nextReturnPct": -3.87
     },
     {
       "date": "2026-12-29",
@@ -14717,8 +14717,8 @@
       "heat": 67,
       "negative": 33,
       "positive": 67,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 3541,
+      "nextReturnPct": 2.88
     },
     {
       "date": "2026-12-29",
@@ -14735,8 +14735,8 @@
       "heat": 52,
       "negative": 34,
       "positive": 66,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 5364,
+      "nextReturnPct": 1.26
     },
     {
       "date": "2026-12-29",
@@ -14753,8 +14753,8 @@
       "heat": 72,
       "negative": 38,
       "positive": 62,
-      "nextClose": null,
-      "nextReturnPct": null
+      "nextClose": 9707,
+      "nextReturnPct": 3.2
     },
     {
       "date": "2026-12-29",
@@ -14768,6 +14768,188 @@
       "signals": [],
       "priority": "通常",
       "posts24h": 964,
+      "heat": 59,
+      "negative": 0,
+      "positive": 100,
+      "nextClose": 5590,
+      "nextReturnPct": 1.49
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "アストロスケール",
+      "methodVersion": "v1.0",
+      "close": 1014,
+      "mood": 100,
+      "label": "浮かれてる",
+      "moodChange": null,
+      "priceChangePct": 1.4,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 912,
+      "heat": 57,
+      "negative": 0,
+      "positive": 100,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "キオクシア",
+      "methodVersion": "v1.0",
+      "close": 9081,
+      "mood": -4,
+      "label": "中立",
+      "moodChange": null,
+      "priceChangePct": 4.09,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 681,
+      "heat": 65,
+      "negative": 52,
+      "positive": 48,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "ソフトバンクグループ",
+      "methodVersion": "v1.0",
+      "close": 4387,
+      "mood": 6,
+      "label": "中立",
+      "moodChange": 19,
+      "priceChangePct": 0.23,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 352,
+      "heat": 40,
+      "negative": 47,
+      "positive": 53,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "データセクション",
+      "methodVersion": "v1.0",
+      "close": 806,
+      "mood": -14,
+      "label": "中立",
+      "moodChange": -19,
+      "priceChangePct": -7.89,
+      "signals": [
+        "Mood急落"
+      ],
+      "priority": "中",
+      "posts24h": 990,
+      "heat": 50,
+      "negative": 57,
+      "positive": 43,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "ファナック",
+      "methodVersion": "v1.0",
+      "close": 6275,
+      "mood": 3,
+      "label": "中立",
+      "moodChange": 20,
+      "priceChangePct": -0.87,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 80,
+      "heat": 0,
+      "negative": 48,
+      "positive": 52,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "メタプラネット",
+      "methodVersion": "v1.0",
+      "close": 149,
+      "mood": 46,
+      "label": "楽観",
+      "moodChange": 12,
+      "priceChangePct": -6.88,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 381,
+      "heat": 58,
+      "negative": 27,
+      "positive": 73,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "三菱重工業",
+      "methodVersion": "v1.0",
+      "close": 3541,
+      "mood": -40,
+      "label": "警戒",
+      "moodChange": null,
+      "priceChangePct": -0.59,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 1152,
+      "heat": 64,
+      "negative": 70,
+      "positive": 30,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "三菱電機",
+      "methodVersion": "v1.0",
+      "close": 5364,
+      "mood": 15,
+      "label": "中立",
+      "moodChange": null,
+      "priceChangePct": -1.11,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 118,
+      "heat": 42,
+      "negative": 42,
+      "positive": 58,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "任天堂",
+      "methodVersion": "v1.0",
+      "close": 9707,
+      "mood": 20,
+      "label": "楽観",
+      "moodChange": null,
+      "priceChangePct": 1.67,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 697,
+      "heat": 67,
+      "negative": 40,
+      "positive": 60,
+      "nextClose": null,
+      "nextReturnPct": null
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "信越化学工業",
+      "methodVersion": "v1.0",
+      "close": 5590,
+      "mood": 100,
+      "label": "浮かれてる",
+      "moodChange": null,
+      "priceChangePct": -0.04,
+      "signals": [],
+      "priority": "通常",
+      "posts24h": 966,
       "heat": 59,
       "negative": 0,
       "positive": 100,

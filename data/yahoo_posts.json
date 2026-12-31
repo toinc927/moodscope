@@ -2782,6 +2782,38 @@
     "fetchedAt": "2026-12-30T23:50:06.197Z"
   },
   {
+    "keyword": "アストロスケール",
+    "date": "2027-01-01",
+    "posts24h": 1203,
+    "searchTerms": [
+      "アストロスケール",
+      "アストロ"
+    ],
+    "pagesFetched": 35,
+    "capped": false,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "アストロスケール",
+        "pagesFetched": 17,
+        "totalResultsAvailable": 1245,
+        "uniquePostsFetched": 662,
+        "capped": false,
+        "status": "success"
+      },
+      {
+        "term": "アストロ",
+        "pagesFetched": 18,
+        "totalResultsAvailable": 1039,
+        "uniquePostsFetched": 547,
+        "capped": false,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:53:47.889Z"
+  },
+  {
     "keyword": "キオクシア",
     "date": "2026-10-08",
     "posts24h": 200,
@@ -4689,6 +4721,29 @@
       }
     ],
     "fetchedAt": "2026-12-30T23:48:02.066Z"
+  },
+  {
+    "keyword": "キオクシア",
+    "date": "2027-01-01",
+    "posts24h": 696,
+    "searchTerms": [
+      "キオクシア"
+    ],
+    "pagesFetched": 20,
+    "capped": false,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "キオクシア",
+        "pagesFetched": 20,
+        "totalResultsAvailable": 1476,
+        "uniquePostsFetched": 696,
+        "capped": false,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:51:36.047Z"
   },
   {
     "date": "2026-09-12",
@@ -8142,6 +8197,47 @@
     "fetchedAt": "2026-12-30T23:46:54.695Z"
   },
   {
+    "keyword": "ソフトバンクグループ",
+    "date": "2027-01-01",
+    "posts24h": 983,
+    "searchTerms": [
+      "ソフトバンクグループ",
+      "ソフバン",
+      "ソフトバンクG"
+    ],
+    "pagesFetched": 25,
+    "capped": true,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "ソフトバンクグループ",
+        "pagesFetched": 20,
+        "totalResultsAvailable": 59,
+        "uniquePostsFetched": 790,
+        "capped": true,
+        "status": "success"
+      },
+      {
+        "term": "ソフバン",
+        "pagesFetched": 3,
+        "totalResultsAvailable": 153,
+        "uniquePostsFetched": 118,
+        "capped": false,
+        "status": "success"
+      },
+      {
+        "term": "ソフトバンクG",
+        "pagesFetched": 2,
+        "totalResultsAvailable": 79,
+        "uniquePostsFetched": 79,
+        "capped": false,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:50:11.820Z"
+  },
+  {
     "date": "2026-10-01",
     "fetchedAt": "2026-10-01T14:17:46.487Z",
     "keyword": "データセクション",
@@ -11587,6 +11683,47 @@
     "fetchedAt": "2026-12-30T23:47:37.600Z"
   },
   {
+    "keyword": "データセクション",
+    "date": "2027-01-01",
+    "posts24h": 1668,
+    "searchTerms": [
+      "データセクション",
+      "データセク",
+      "デーセク"
+    ],
+    "pagesFetched": 43,
+    "capped": true,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "データセクション",
+        "pagesFetched": 20,
+        "totalResultsAvailable": 58,
+        "uniquePostsFetched": 782,
+        "capped": true,
+        "status": "success"
+      },
+      {
+        "term": "データセク",
+        "pagesFetched": 3,
+        "totalResultsAvailable": 64,
+        "uniquePostsFetched": 120,
+        "capped": false,
+        "status": "success"
+      },
+      {
+        "term": "デーセク",
+        "pagesFetched": 20,
+        "totalResultsAvailable": 1546,
+        "uniquePostsFetched": 797,
+        "capped": false,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:51:12.032Z"
+  },
+  {
     "date": "2026-09-12",
     "fetchedAt": "2026-09-12T14:44:59.793Z",
     "keyword": "ハーモニック・ドライブ",
@@ -13770,6 +13907,29 @@
       }
     ],
     "fetchedAt": "2026-12-30T23:46:43.762Z"
+  },
+  {
+    "keyword": "ファナック",
+    "date": "2027-01-01",
+    "posts24h": 788,
+    "searchTerms": [
+      "ファナック"
+    ],
+    "pagesFetched": 20,
+    "capped": true,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "ファナック",
+        "pagesFetched": 20,
+        "totalResultsAvailable": 52,
+        "uniquePostsFetched": 788,
+        "capped": true,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:49:41.568Z"
   },
   {
     "date": "2026-10-01",
@@ -16468,6 +16628,38 @@
       }
     ],
     "fetchedAt": "2026-12-30T23:47:06.897Z"
+  },
+  {
+    "keyword": "メタプラネット",
+    "date": "2027-01-01",
+    "posts24h": 234,
+    "searchTerms": [
+      "メタプラネット",
+      "メタプラ"
+    ],
+    "pagesFetched": 6,
+    "capped": false,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "メタプラネット",
+        "pagesFetched": 2,
+        "totalResultsAvailable": 125,
+        "uniquePostsFetched": 80,
+        "capped": false,
+        "status": "success"
+      },
+      {
+        "term": "メタプラ",
+        "pagesFetched": 4,
+        "totalResultsAvailable": 281,
+        "uniquePostsFetched": 160,
+        "capped": false,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:50:19.003Z"
   },
   {
     "date": "2026-09-12",
@@ -19879,6 +20071,47 @@
     "fetchedAt": "2026-12-30T23:49:33.130Z"
   },
   {
+    "keyword": "三菱重工業",
+    "date": "2027-01-01",
+    "posts24h": 1059,
+    "searchTerms": [
+      "三菱重工業",
+      "三菱重工",
+      "三菱重"
+    ],
+    "pagesFetched": 27,
+    "capped": true,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "三菱重工業",
+        "pagesFetched": 20,
+        "totalResultsAvailable": 43,
+        "uniquePostsFetched": 784,
+        "capped": true,
+        "status": "success"
+      },
+      {
+        "term": "三菱重工",
+        "pagesFetched": 3,
+        "totalResultsAvailable": 198,
+        "uniquePostsFetched": 118,
+        "capped": false,
+        "status": "success"
+      },
+      {
+        "term": "三菱重",
+        "pagesFetched": 4,
+        "totalResultsAvailable": 271,
+        "uniquePostsFetched": 160,
+        "capped": false,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:53:02.228Z"
+  },
+  {
     "keyword": "三菱電機",
     "date": "2026-10-08",
     "posts24h": 109,
@@ -22535,6 +22768,38 @@
     "fetchedAt": "2026-12-30T23:49:36.796Z"
   },
   {
+    "keyword": "三菱電機",
+    "date": "2027-01-01",
+    "posts24h": 117,
+    "searchTerms": [
+      "三菱電機",
+      "三菱電"
+    ],
+    "pagesFetched": 3,
+    "capped": false,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "三菱電機",
+        "pagesFetched": 2,
+        "totalResultsAvailable": 91,
+        "uniquePostsFetched": 80,
+        "capped": false,
+        "status": "success"
+      },
+      {
+        "term": "三菱電",
+        "pagesFetched": 1,
+        "totalResultsAvailable": 37,
+        "uniquePostsFetched": 37,
+        "capped": false,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:53:05.832Z"
+  },
+  {
     "date": "2026-09-12",
     "fetchedAt": "2026-09-12T14:20:39.886Z",
     "keyword": "九州電力",
@@ -24448,6 +24713,29 @@
       }
     ],
     "fetchedAt": "2026-12-30T23:48:26.514Z"
+  },
+  {
+    "keyword": "任天堂",
+    "date": "2027-01-01",
+    "posts24h": 607,
+    "searchTerms": [
+      "任天堂"
+    ],
+    "pagesFetched": 20,
+    "capped": true,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "任天堂",
+        "pagesFetched": 20,
+        "totalResultsAvailable": 2436,
+        "uniquePostsFetched": 607,
+        "capped": true,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:52:00.074Z"
   },
   {
     "keyword": "信越化学工業",
@@ -27851,6 +28139,47 @@
       }
     ],
     "fetchedAt": "2026-12-30T23:48:57.296Z"
+  },
+  {
+    "keyword": "信越化学工業",
+    "date": "2027-01-01",
+    "posts24h": 926,
+    "searchTerms": [
+      "信越化学工業",
+      "信越化学",
+      "信越化"
+    ],
+    "pagesFetched": 24,
+    "capped": false,
+    "status": "success",
+    "methodVersion": "v1.0",
+    "termResults": [
+      {
+        "term": "信越化学工業",
+        "pagesFetched": 8,
+        "totalResultsAvailable": 540,
+        "uniquePostsFetched": 319,
+        "capped": false,
+        "status": "success"
+      },
+      {
+        "term": "信越化学",
+        "pagesFetched": 14,
+        "totalResultsAvailable": 1079,
+        "uniquePostsFetched": 554,
+        "capped": false,
+        "status": "success"
+      },
+      {
+        "term": "信越化",
+        "pagesFetched": 2,
+        "totalResultsAvailable": 78,
+        "uniquePostsFetched": 77,
+        "capped": false,
+        "status": "success"
+      }
+    ],
+    "fetchedAt": "2026-12-31T20:52:29.499Z"
   },
   {
     "date": "2026-09-12",

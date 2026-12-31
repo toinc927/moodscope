@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-30T23:53:25.717Z",
+  "updatedAt": "2026-12-31T20:57:05.940Z",
   "stocks": [
     {
       "keyword": "ファナック",
-      "currentDate": "2026-12-30",
-      "currentMood": 3,
-      "previousDate": "2026-12-29",
-      "previousMood": -17,
-      "change": 20,
+      "currentDate": "2026-12-31",
+      "currentMood": -38,
+      "previousDate": "2026-12-30",
+      "previousMood": 3,
+      "change": -41,
       "status": "計算済み"
     },
     {
       "keyword": "ソフトバンクグループ",
-      "currentDate": "2026-12-30",
-      "currentMood": 6,
-      "previousDate": "2026-12-29",
-      "previousMood": -13,
-      "change": 19,
+      "currentDate": "2026-12-31",
+      "currentMood": -20,
+      "previousDate": "2026-12-30",
+      "previousMood": 6,
+      "change": -26,
       "status": "計算済み"
     },
     {
       "keyword": "メタプラネット",
-      "currentDate": "2026-12-30",
-      "currentMood": 46,
-      "previousDate": "2026-12-29",
-      "previousMood": 34,
-      "change": 12,
+      "currentDate": "2026-12-31",
+      "currentMood": 43,
+      "previousDate": "2026-12-30",
+      "previousMood": 46,
+      "change": -3,
       "status": "計算済み"
     },
     {
       "keyword": "データセクション",
-      "currentDate": "2026-12-30",
-      "currentMood": -14,
-      "previousDate": "2026-12-29",
-      "previousMood": 5,
-      "change": -19,
+      "currentDate": "2026-12-31",
+      "currentMood": 40,
+      "previousDate": "2026-12-30",
+      "previousMood": -14,
+      "change": 54,
       "status": "計算済み"
     }
   ]

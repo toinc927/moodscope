@@ -1,35 +1,28 @@
 {
-  "updatedAt": "2026-12-31T20:57:06.014Z",
+  "updatedAt": "2027-01-01T21:20:37.707Z",
   "stocks": [
     {
       "keyword": "ファナック",
-      "currentMood": -38,
-      "moodChange": -41,
+      "currentMood": 50,
+      "moodChange": 88,
       "priceChangePct": -0.87,
-      "signals": [
-        "Mood急落",
-        "悲観急変"
-      ],
-      "priority": "高",
+      "signals": [],
+      "priority": "通常",
       "status": "計算済み"
     },
     {
       "keyword": "ソフトバンクグループ",
-      "currentMood": -20,
-      "moodChange": -26,
+      "currentMood": 26,
+      "moodChange": 46,
       "priceChangePct": 0.23,
-      "signals": [
-        "警戒なのに株価上昇",
-        "Mood急落",
-        "悲観急変"
-      ],
-      "priority": "高",
+      "signals": [],
+      "priority": "通常",
       "status": "計算済み"
     },
     {
       "keyword": "メタプラネット",
-      "currentMood": 43,
-      "moodChange": -3,
+      "currentMood": 68,
+      "moodChange": 25,
       "priceChangePct": -6.88,
       "signals": [],
       "priority": "通常",
@@ -37,11 +30,13 @@
     },
     {
       "keyword": "データセクション",
-      "currentMood": 40,
-      "moodChange": 54,
+      "currentMood": 20,
+      "moodChange": -20,
       "priceChangePct": -7.89,
-      "signals": [],
-      "priority": "通常",
+      "signals": [
+        "Mood急落"
+      ],
+      "priority": "中",
       "status": "計算済み"
     }
   ]
